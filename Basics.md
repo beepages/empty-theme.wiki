@@ -4,17 +4,11 @@
 # Basics
 ### Main files
 *`home.html` The landing page of your theme
-
 *`post.html` Provides the layout for posts
-
 *`page.html` Provides the layout for normal pages
-
 *`glossary.html` The layout for the post listing page
-
 *`notfound.html` Loads when a URL cannot be found
-
 *`style.html` A placeholder CSS file
-
 *`scripts/glossary.js` Loads the post list data to be displayed
 
 ### Configuration files
