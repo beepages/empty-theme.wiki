@@ -2,6 +2,9 @@
 [Clone the empty theme](https://github.com/beepages/empty-theme) to get the required files for your theme.
 
 # Basics
+
+Before files are shown, they are parsed by BeePages for file references and parameter accesses. The main theme files are the starting point for the theme to display what is desired. It can load other files and parameters from there. Every file is checked for file references as they are loaded.
+
 ### Main files
 * `home.html` The landing page of your theme
 * `post.html` Provides the layout for posts
