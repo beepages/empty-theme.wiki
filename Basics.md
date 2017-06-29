@@ -3,16 +3,24 @@
 
 # Basics
 ### Main files
--`home.html` The landing page of your theme
--`post.html` Provides the layout for posts
--`page.html` Provides the layout for normal pages
--`glossary.html` The layout for the post listing page
--`notfound.html` Loads when a URL cannot be found
--`style.html` A placeholder CSS file
--`scripts/glossary.js` Loads the post list data to be displayed
+*`home.html` The landing page of your theme
+
+*`post.html` Provides the layout for posts
+
+*`page.html` Provides the layout for normal pages
+
+*`glossary.html` The layout for the post listing page
+
+*`notfound.html` Loads when a URL cannot be found
+
+*`style.html` A placeholder CSS file
+
+*`scripts/glossary.js` Loads the post list data to be displayed
+
 ### Configuration files
--`theme.bzt` Lists the generators (files that are parsed by BeePages to be displayed)
--`config.json` Name, author, and version of your theme, along with parameters specific to your theme
+*`theme.bzt` Lists the generators (files that are parsed by BeePages to be displayed)
+
+*`config.json` Name, author, and version of your theme, along with parameters specific to your theme
 
 # Loading files
 You can load any file to be synchronously inserted into your file, using `[[file/path/here.ext]]`
@@ -21,8 +29,9 @@ Use `[[::filename.ext]]` to load files that are in the same directory as the cur
 # URL parameters
 Parameters are accessed using `{{parameterName}}` and are inserted when your file is loaded. Parameters are defined in the route file in the root folder or in `config.json` of your theme.
 Fundamental parameters:
--`{{postID}}` The ID of the post that is to be loaded
--`{{SITENAME}}` The name of the site using the theme
+*`{{postID}}` The ID of the post that is to be loaded
+
+*`{{SITENAME}}` The name of the site using the theme
 
 # Loading from the `data/` folder
-Instead of using `[[./data/my_file.ext]]` there is a shortcut `\`my_file.ext\``
+Instead of using `[[./data/my_file.ext]]` there is a shortcut \``my_file.ext`\`
