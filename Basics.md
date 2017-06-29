@@ -22,8 +22,8 @@ Before files are shown, they are parsed by BeePages for file references and para
 You can load any file to be synchronously inserted into your file, using `[[file/path/here.ext]]`
 Use `[[::filename.ext]]` to load files that are in the same directory as the current file. `[[::` is the references the current folder instead of the root folder.
 
-# URL parameters
-Parameters are accessed using `{{parameterName}}` and are inserted when your file is loaded. Parameters are defined in the route file in the root folder or in `config.json` of your theme.
+# Parameters
+Parameters are accessed using `{{parameterName}}` and are inserted when your file is loaded. Parameters are defined in the route file in the root folder (loads pieces of the URL), or in `config.json`.
 Fundamental parameters:
 * `{{postID}}` The ID of the post that is to be loaded
 * `{{SITENAME}}` The name of the site using the theme
