@@ -24,7 +24,7 @@ Use `[[::filename.ext]]` to load files that are in the same directory as the cur
 
 # Parameters
 Parameters are accessed using `{{parameterName}}` and are inserted when your file is loaded. Parameters are defined in the route file in the root folder (loads pieces of the URL), or in `config.json`.
-Fundamental parameters:
+Predefined parameters include
 * `{{postID}}` The ID of the post that is to be loaded
 * `{{SITENAME}}` The name of the site using the theme
 
