@@ -27,6 +27,7 @@ Parameters are accessed using `{{parameterName}}` and are inserted when your fil
 Predefined parameters include
 * `{{postID}}` The ID of the post that is to be loaded
 * `{{SITENAME}}` The name of the site using the theme
+* `{{pageName}}` The name of the page / post
 
 # Loading from the `data/` folder
 Instead of using `[[./data/my_file.ext]]` there is a shortcut \``my_file.ext`\`
