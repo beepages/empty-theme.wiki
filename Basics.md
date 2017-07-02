@@ -1,5 +1,5 @@
 # Getting started
-[Clone the empty theme](https://github.com/beepages/empty-theme) to get the required files for your theme.
+[Download the empty theme](https://github.com/beepages/empty-theme) and extract to your `/theme/current/` folder to get the required files for your theme.
 
 # Basics
 
